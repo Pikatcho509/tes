@@ -1,0 +1,4 @@
+MONGODB_URI=mongodb://localhost:27017/soutien_ensemble
+JWT_SECRET=votre_secret_jwt_super_securise
+NODE_ENV=development
+PORT=5000

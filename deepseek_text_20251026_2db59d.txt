@@ -1,0 +1,14 @@
+soutien-ensemble/
+├── backend/
+│   ├── models/          # Modèles MongoDB
+│   ├── routes/          # Routes API
+│   ├── middleware/      # Middlewares
+│   └── server.js        # Point d'entrée
+├── frontend/
+│   ├── public/          # Fichiers statics
+│   ├── src/
+│   │   ├── components/  # Composants React
+│   │   ├── pages/       # Pages de l'application
+│   │   └── App.js       # Composant principal
+│   └── package.json
+└── README.md
